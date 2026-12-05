@@ -365,6 +365,27 @@
 - **保留**：指挥官自身不建持久目标、20分钟校准闹钟、整队收工权在用户、真实证据分层、唯一集成与共享实例不抢身体、不可逆才审批
 - **公开证据入口**：`架构/006-Harness模块.md`
 
+## D-20261123-PRETRAIN-002 · architecture-v7
+
+- **时间**：2026-11-23T22:45:00+08:00
+- **类型**：human_confirmed
+- **摘要**：预训练/真实环境适配，首片驱动相关能力补全；积木AC长期积累、学习过程案例、实验台统一证据体验及默认/特殊目标分离。
+- **影响节点**：goal、coding、learning、numen、acx、worldstate、learner、external-learner、skill-lifecycle、learning-trace、evidence-validation、evidence-boundary、taskchain、autonomy、master-construction、cycle-training、runtime-assurance
+- **纠正**：预训练非权重训练或正式轮回；特殊展示限制不泛化默认通关；热加载不等所有底层代码可热改
+- **保留**：四线、唯一身体与领域写权、现有原证与完整能力承诺、主人最新暂停
+- **公开证据入口**：`架构/034-架构思维导航MCP.md`、`架构/044-默认通关与拍摄专用任务.md`、`施工/055-轮回准备四组并行开发与联调.md`
+
+## D-20261127-VERIFY-ARCH-001 · architecture-v8
+
+- **时间**：2026-11-27T01:15:00+08:00
+- **类型**：human_confirmed
+- **摘要**：架构MCP与验证工具合并使用：功能线可共享节点，节点含行为卡和证据需求；验证优先、记录其次，未验不冒充有效。
+- **影响节点**：death-fact-and-loss、backup-and-recovery-decision、execution-and-terminal-feedback、replan-and-resume、supervision-fingerprint、supervision-intervene、verification-architecture、asset-recovery、rdd、evidence-validation
+- **取代**：D-20261123-PRETRAIN-002:architecture_mcp_verification_design_only
+- **纠正**：架构MCP不是验证工具附属文档；它提供判断依据和上下游影响。不把去村庄/两盾/满血等经验直接写成全局硬门。
+- **保留**：四线、原节点ID、来源哈希、五维状态、只读导航、现有接口；实际效果仍由原证验证，不更新旧模块实现状态
+- **公开证据入口**：`架构/034-架构思维导航MCP.md`、`架构/038-进游戏验证指针.md`、`工程/进游戏验证/002-游戏验证规范及盲点.md`
+
 ## 怎么用这些记录
 
 1. 找到与你问题相关的决策编号（例如 D-20261117-EXEC-001）。
